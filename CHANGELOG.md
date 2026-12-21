@@ -1,3 +1,12 @@
+## [1.9.10](https://github.com/telnetdoogie/transmission-trackers/compare/v1.9.9...v1.9.10) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update ci dependencies ([#195](https://github.com/telnetdoogie/transmission-trackers/issues/195)) ([e8e1b22](https://github.com/telnetdoogie/transmission-trackers/commit/e8e1b22b10352c6d3e7bd95971859bb614151b67))
+
+
+
 ## [1.9.9](https://github.com/telnetdoogie/transmission-trackers/compare/v1.9.8...v1.9.9) (2026-08-09)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * **deps:** update ci dependencies to v2.33.1 ([#168](https://github.com/telnetdoogie/transmission-trackers/issues/168)) ([5a0e011](https://github.com/telnetdoogie/transmission-trackers/commit/5a0e011f7ddae2190f0ffcb3b91b381814201dbe))
-
-
-
-## [1.9.5](https://github.com/telnetdoogie/transmission-trackers/compare/v1.9.4...v1.9.5) (2026-03-26)
-
-
-### Bug Fixes
-
-* **deps:** update dependency requests to v2.33.0 [security] ([7e38712](https://github.com/telnetdoogie/transmission-trackers/commit/7e387127b774d0ac89a5c5f8e2fe3b138bcfcd79))
 
 
 
